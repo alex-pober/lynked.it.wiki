@@ -11,7 +11,7 @@
  User would have the option to see all their current account info and be able to edit it.
 
 # 5. Account Termination
- When use clicks on account info page there would be an option to terminate the account with a prompt that asks if they are sure.
+ When user clicks on account info page there would be an option to terminate the account with a prompt that asks if they are sure.
 
 # 6. Links
  After user creates an account they would be able to create links to any website they want.
