@@ -7,7 +7,7 @@
 # Signup Form
 ![Signup Form](https://i.imgur.com/OWAGVrR.png)
 
-# Link creation page
+# Link creation/edit page
 ![Link creation](https://i.imgur.com/dE2sqWr.png)
 
 # Edit Account Info
