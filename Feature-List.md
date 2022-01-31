@@ -12,7 +12,6 @@
  3. User (logged in) can edit links
  4. User (logged in) can delete links
 # Menu (only if toggled "restaurant" on sign up)
- 1. Create, Read, Edit, Delete menu categories
- 2. Create, Read, Edit, Delete menu items
+ 1. Create, Read, Edit, Delete menu links
 # Analytics
  1. Dashboard that shows how many times every link has been clicked
